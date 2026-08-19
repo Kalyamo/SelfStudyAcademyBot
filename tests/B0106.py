@@ -1,57 +1,57 @@
 TEST = {
-    "code": "B0105",
-    "title": "EKUK mavzusi bo‘yicha mashqlar",
-    "instruction": "Javobni faqat son ko‘rinishida yuboring. Masalan: 12",
+    "code": "B0106",
+    "title": "EKUB mavzusi bo‘yicha mashqlar",
+    "instruction": "Javobni faqat son ko‘rinishida yuboring. Masalan: 6",
     "questions": [
         {
-            "question_image": "questions/b010601.png",
+            "question_image": "questions/b010701.png",
+            "answer": "3",
+            "explanation_image": "images/b010701.png"
+        },
+        {
+            "question_image": "questions/b010702.png",
+            "answer": "4",
+            "explanation_image": "images/b010702.png"
+        },
+        {
+            "question_image": "questions/b010703.png",
+            "answer": "5",
+            "explanation_image": "images/b010703.png"
+        },
+        {
+            "question_image": "questions/b010704.png",
             "answer": "6",
-            "explanation_image": "images/b010601.png"
+            "explanation_image": "images/b010704.png"
         },
         {
-            "question_image": "questions/b010602.png",
+            "question_image": "questions/b010705.png",
+            "answer": "7",
+            "explanation_image": "images/b010705.png"
+        },
+        {
+            "question_image": "questions/b010706.png",
+            "answer": "4",
+            "explanation_image": "images/b010706.png"
+        },
+        {
+            "question_image": "questions/b010707.png",
+            "answer": "6",
+            "explanation_image": "images/b010707.png"
+        },
+        {
+            "question_image": "questions/b010708.png",
             "answer": "12",
-            "explanation_image": "images/b010602.png"
+            "explanation_image": "images/b010708.png"
         },
         {
-            "question_image": "questions/b010603.png",
-            "answer": "10",
-            "explanation_image": "images/b010603.png"
+            "question_image": "questions/b010709.png",
+            "answer": "15",
+            "explanation_image": "images/b010709.png"
         },
         {
-            "question_image": "questions/b010604.png",
-            "answer": "24",
-            "explanation_image": "images/b010604.png"
-        },
-        {
-            "question_image": "questions/b010605.png",
-            "answer": "36",
-            "explanation_image": "images/b010605.png"
-        },
-        {
-            "question_image": "questions/b010606.png",
-            "answer": "30",
-            "explanation_image": "images/b010606.png"
-        },
-        {
-            "question_image": "questions/b010607.png",
-            "answer": "36",
-            "explanation_image": "images/b010607.png"
-        },
-        {
-            "question_image": "questions/b010608.png",
-            "answer": "42",
-            "explanation_image": "images/b010608.png"
-        },
-        {
-            "question_image": "questions/b010609.png",
-            "answer": "80",
-            "explanation_image": "images/b010609.png"
-        },
-        {
-            "question_image": "questions/b010610.png",
-            "answer": "72",
-            "explanation_image": "images/b010610.png"
+            "question_image": "questions/b010710.png",
+            "answer": "14",
+            "explanation_image": "images/b010710.png"
         }
     ]
 }
